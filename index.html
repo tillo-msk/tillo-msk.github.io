@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tillo. Barber — барбершоп в Зябликово, Шипиловская ул., 58 к1 (демо)</title>
+<meta name="description" content="Демо-концепт сайта барбершопа Tillo. Barber в Москве: мужская и детская стрижка по предварительной записи. Шипиловская ул., 58 к1, 3 этаж, офис 301, Зябликово.">
+<meta name="theme-color" content="#15181b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="img/interior-hall.webp" as="image">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<!-- Спрайт: иконки в стиле Lucide -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-aur" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-adr" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+  <symbol id="i-ad" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-au" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-cu" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-cd" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path class="v" style="opacity:var(--pm-v,1);transition:opacity .2s" d="M12 5v14"/></symbol>
+</svg>
+
+<a class="skip" href="#services">Перейти к услугам</a>
+
+<div class="demo" role="note"><b>Демо-концепт, не официальный сайт, удалим по первой просьбе</b></div>
+
+<header class="header">
+  <a class="logo" href="#top" aria-label="Tillo. Barber — на главную">tillo<b class="ldot">.</b>barber</a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#services">Услуги</a>
+    <a href="#about">О барбершопе</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#works">Фото</a>
+    <a href="#location">Контакты</a>
+  </nav>
+  <a class="cta-link" href="#appointment">Записаться <svg class="ic"><use href="#i-aur"/></svg></a>
+</header>
+
+<main>
+  <!-- 01 HERO -->
+  <section class="hero" id="top" aria-label="Tillo. Barber">
+    <div class="scene">
+      <div class="obj o-shears" aria-hidden="true"><div class="obj-move" data-obj="0"><div class="obj-float" style="animation-delay:-2s"><img src="img/hero/shears.webp" width="1239" height="482" alt="" decoding="async" fetchpriority="high"></div></div></div>
+      <div class="obj o-c1 pcard" aria-hidden="true"><div class="obj-move" data-obj="1"><div class="obj-float b"><img src="img/interior-mural.webp" width="576" height="768" alt="" decoding="async"></div></div></div>
+      <div class="obj o-c2 pcard near" aria-hidden="true"><div class="obj-move" data-obj="2"><div class="obj-float flip"><img src="img/interior-wash.webp" width="960" height="1280" alt="" decoding="async"></div></div></div>
+      <div class="obj o-c3 pcard" aria-hidden="true"><div class="obj-move" data-obj="3"><div class="obj-float" style="animation-delay:-4s"><img src="img/interior-chair.webp" width="768" height="576" alt="" decoding="async"></div></div></div>
+
+      <div class="title-wrap" id="heroTitle"><h1 class="title"><span>TILLO<b class="dot">.</b></span><span class="sr-only"> Barber — барбершоп в Зябликово, Москва</span></h1></div>
+
+      <div class="tagline" id="heroTag">
+        <h2>Мужская и детская<br><span class="stitch-u">стрижка</span></h2>
+        <div class="tag-row">
+          <p>Барбершоп в Зябликово.<br>Шипиловская ул., 58 к1, офис 301.</p>
+          <a class="round-btn" href="#services" aria-label="К услугам"><svg class="ic"><use href="#i-adr"/></svg></a>
+        </div>
+      </div>
+
+      <div class="scene-foot">
+        <a class="capsule" href="#services"><i><svg class="ic"><use href="#i-ad"/></svg></i><span id="capText">Листайте вниз</span></a>
+        <p class="scene-note">Яндекс Карты — 5,0<br>по предварительной записи</p>
+      </div>
+      <div class="progress" id="heroProgress" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 02 УСЛУГИ -->
+  <section class="catalog" id="services" aria-labelledby="svc-title">
+    <div class="sec-top"><span class="lbl">Услуги</span><span class="num">02 / Услуги</span></div>
+    <div class="cat-head">
+      <h2 class="cat-title" id="svc-title">Стрижки<br><span class="m">по записи</span><span class="dot">.</span></h2>
+      <p class="cat-aside">Услуги — из карточек барбершопа<br>на Яндекс Картах и в 2ГИС.<br><span class="m">Стоимость уточняйте по телефону.</span></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Категории услуг" id="tabs"></div>
+    <div class="stage" id="stage" role="tabpanel" aria-labelledby="">
+      <div class="wheel" id="wheel" role="region" aria-label="Барабан услуг" tabindex="0">
+        <div class="dial" aria-hidden="true"><div class="dial-rot" id="dialRot"></div></div>
+        <span class="wheel-dot" aria-hidden="true"></span>
+        <ul class="opts" id="opts" role="listbox" aria-label="Услуги"></ul>
+        <div class="wheel-ctrl">
+          <p class="hint" id="wheelHint">Прокрутите, чтобы выбрать услугу</p>
+          <div class="ctrl-btns">
+            <button class="cbtn" id="wUp" type="button" aria-label="Предыдущая услуга"><svg class="ic"><use href="#i-cu"/></svg></button>
+            <span class="cnt" id="wCnt">01 <span class="m">/ 01</span></span>
+            <button class="cbtn" id="wDown" type="button" aria-label="Следующая услуга"><svg class="ic"><use href="#i-cd"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="card" id="card" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="cat-foot">
+      <p>Прайс-листа в открытых источниках нет</p>
+      <p class="m">Мужская стрижка указана на Яндекс Картах и в 2ГИС, детская — в 2ГИС. Стоимость уточняйте по телефону <a href="tel:+79264478880">+7 926 447-88-80</a>.</p>
+    </div>
+  </section>
+
+  <!-- 03 О БАРБЕРШОПЕ -->
+  <section class="sec dark" id="about" aria-labelledby="about-title">
+    <div class="sec-top"><span class="lbl">О барбершопе</span><span class="num">03 / Tillo. Barber</span></div>
+    <div class="about-grid">
+      <div class="about-l">
+        <h2 class="about-h" id="about-title">Барбершоп<br><span class="b">в Зябликово.</span></h2>
+        <p class="about-sub">Шипиловская ул., 58 к1, 3 этаж, офис 301.<br>Метро «Шипиловская» — 240 м.</p>
+        <a class="u-link" href="#services">Посмотреть услуги <svg class="ic"><use href="#i-adr"/></svg></a>
+        <figure class="about-photo"><img src="img/interior-chair.webp" width="768" height="576" alt="Зал барбершопа: кресло, зеркало, роспись на стене" loading="lazy" decoding="async"><figcaption>Зал барбершопа — фото с Яндекс Карт</figcaption></figure>
+      </div>
+      <div class="about-r">
+        <p class="about-lead">«Лёгкая и веселая атмосфера. Футбольная тематика. Быстро и четко стригут» — так о барбершопе пишут в отзывах.</p>
+        <p class="about-p">На стенах — роспись, в зале — постеры футболистов и мойка (по фото на Яндекс Картах). В 2ГИС указаны Wi-Fi, оплата наличными и переводом с карты.</p>
+        <div class="rows">
+          <div class="row"><span class="n">01</span><div><h3>5,0 на Яндекс Картах</h3><p>172 оценки и 110 отзывов (на 6 декабря 2026).</p></div></div>
+          <div class="row"><span class="n">02</span><div><h3>По предварительной записи</h3><p>Так указано и в 2ГИС, и на Яндекс Картах. Время работы уточняйте по телефону.</p></div></div>
+          <div class="row"><span class="n">03</span><div><h3>Стригут и детей</h3><p>Детская стрижка указана в карточке 2ГИС.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ОТЗЫВЫ -->
+  <section class="sec reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="sec-top"><span class="lbl">Отзывы</span><span class="num">04 / Tillo. Barber</span></div>
+    <div class="sec-head">
+      <h2 class="h2" id="rev-title">Что пишут<br><span class="m">клиенты.</span></h2>
+      <p class="sec-aside">Короткие цитаты из отзывов на Яндекс Картах (2024–2026). Полные тексты — по ссылкам.</p>
+    </div>
+    <div class="rv-list" id="rvList">
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 01</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«В этой работает Азиз - стрижет быстро и хорошо. Ни разу не было претензий по стрижке.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>март 2026</span></div>
+        <h3 class="rv-name">Amarok Grey</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 02</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Ходим к Азизу стричься всей семьей. Хороший мастер своего дела!!!»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>август 2026</span></div>
+        <h3 class="rv-name">Виктор К.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 03</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Очень красивый и чистый кабинет. Мастер крутой👍 Подсказал как лучше и замечательно подстриг»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>февраль 2026</span></div>
+        <h3 class="rv-name">Анохина Т.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 04</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Стрижки по вменяемым ценам. Для меня ещё большой плюс - это наследование профессии, таковая трудовая династия.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>январь 2026</span></div>
+        <h3 class="rv-name">Михаил</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 05</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Получаю довольно качественную услугу. Мастера креативные и внимательные.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>август 2025</span></div>
+        <h3 class="rv-name">Андрей Б.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 06</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Стрижку сопровождает интересными разговорами. Также есть интересная коллекция. Стрижкой доволен.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>январь 2025</span></div>
+        <h3 class="rv-name">Владислав</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 07</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Езжу с западного округа со Строгино на Шипиловскую ради того чтобы попасть к Тилло.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>ноябрь 2024</span></div>
+        <h3 class="rv-name">Денис С.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 08</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Тило это реально очень хороший мастер!!! Хожу уже больше 3 лет только к нему!»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>ноябрь 2024</span></div>
+        <h3 class="rv-name">Максим С.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 09</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Мастер как дирижёр над головой, виртуозно владеет инструментом. Стрижка получилась на 10 из 10!!!»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>апрель 2024</span></div>
+        <h3 class="rv-name">КСМК</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Tillo / 10</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Классная студия, красивая и комфортная… Хорошо стригут, а главное быстро.»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>июль 2024</span></div>
+        <h3 class="rv-name">Анна К.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/tillo_barber/129228769747/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+    </div>
+    <div class="rv-foot">
+      <p class="sec-note">Рейтинг на Яндекс Картах — 5,0 (172 оценки, 110 отзывов).</p>
+      <div class="rv-nav" aria-hidden="true"><span id="rvCnt">01 / 10</span></div>
+    </div>
+  </section>
+
+  <!-- 05 ФОТО -->
+  <section class="sec works" id="works" aria-labelledby="w-title">
+    <div class="sec-top"><span class="lbl">Фото</span><span class="num">05 / Tillo. Barber</span></div>
+    <div class="sec-head">
+      <h2 class="h2" id="w-title">Работы<br><span class="m">мастера.</span></h2>
+      <p class="sec-aside">Работы (фото с Яндекс Карт). Кадры обрезаны до причёски. Примеры работ — не привязаны к ценам.</p>
+    </div>
+    <div class="w-strip cut">
+      <figure class="w cut"><img src="img/work-fade-2.webp" alt="Короткая стрижка с фейдом — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w cut"><img src="img/work-fade-3.webp" alt="Короткая стрижка с фейдом — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w cut"><img src="img/work-crop.webp" alt="Стрижка с фейдом — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w cut"><img src="img/work-fade-1.webp" alt="Стрижка с фейдом — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+    </div>
+    <h3 class="w-sub">Зал</h3>
+    <div class="w-strip">
+      <figure class="w"><img src="img/interior-hall.webp" alt="Зал барбершопа: роспись на стене, диван, кресло, мойка — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w"><img src="img/interior-mural.webp" alt="Роспись на стене барбершопа — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w"><img src="img/interior-chair.webp" alt="Кресло барбера и зеркало — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+      <figure class="w"><img src="img/interior-wash.webp" alt="Зал: кресло и мойка — фото с Яндекс Карт" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="m-note">Фото — из галереи барбершопа на Яндекс Картах (подпись источника — в подвале).</p>
+  </section>
+
+  <!-- 07 АДРЕС -->
+  <section class="sec loc" id="location" aria-labelledby="loc-title">
+    <div class="sec-top"><span class="lbl">Где нас найти</span><span class="num">06 / Tillo. Barber</span></div>
+    <div class="loc-grid">
+      <div class="loc-l">
+        <h2 class="h2" id="loc-title">3 этаж,<br><span class="m">офис 301.</span></h2>
+        <p class="addr">Москва,<br>Шипиловская ул., 58 к1</p>
+        <p class="addr-sub">3 этаж, офис 301 · Зябликово · метро «Шипиловская» — 240 м</p>
+        <dl class="hours">
+          <div><dt>Запись</dt><dd>предварительная</dd></div>
+          <div><dt>Часы работы</dt><dd>уточняйте по телефону</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a href="tel:+79264478880"><span>Позвонить</span><span class="v">+7 926 447-88-80</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://wa.me/79264478880" target="_blank" rel="noopener"><span>WhatsApp</span><span class="v">+7 926 447-88-80</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://t.me/+79264478880" target="_blank" rel="noopener"><span>Telegram</span><span class="v">+7 926 447-88-80</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://yandex.ru/maps/org/tillo_barber/129228769747/" target="_blank" rel="noopener"><span>Маршрут на Яндекс Картах</span><span class="v">Шипиловская, 58 к1</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://2gis.ru/moscow/firm/70000001087044778" target="_blank" rel="noopener"><span>Карточка в 2ГИС</span><span class="v">Tillo. Barber</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+        </ul>
+        <p class="sec-note">До метро «Шипиловская» — 240 м по Яндекс Картам и 250 м по 2ГИС; до «Красногвардейской» — 1,1 км. Барбершоп — в офисе бизнес-центра; на Яндекс Картах указан лифт, в 2ГИС — пандус, широкий лифт, доступный вход с детской коляской, частично доступный вход на инвалидной коляске.</p>
+      </div>
+      <div class="map photo" role="img" aria-label="Фото: вход в здание на Шипиловской, 58 к1 и дверь офиса 301">
+        <img src="img/entrance-building.webp" width="960" height="720" alt="" loading="lazy" decoding="async">
+        <span class="m-tl">Как найти</span>
+        <figure class="door"><img src="img/door-301.webp" width="960" height="1280" alt="" loading="lazy" decoding="async"><figcaption>Дверь офиса 301</figcaption></figure>
+        <span class="pin-lbl">Вход в здание — под вывеской OZON, барбершоп — на 3 этаже, офис 301 (по фото на Яндекс Картах)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 ЗАПИСЬ -->
+  <section class="appt" id="appointment" aria-labelledby="appt-title">
+    <div class="appt-l">
+      <div class="sec-top"><span class="lbl">Запись</span><span class="num">07 / Tillo. Barber</span></div>
+      <h2 class="appt-h" id="appt-title">Записаться<br><span class="m">на стрижку.</span></h2>
+      <p class="appt-p">Работают по предварительной записи. Телефон — по 2ГИС и Яндекс Картам; WhatsApp и Telegram на этот номер — по 2ГИС.</p>
+      <div class="quick">
+        <a class="main" href="tel:+79264478880">Позвонить <span class="v">+7 926 447-88-80</span><svg class="ic"><use href="#i-aur"/></svg></a>
+        <a href="https://wa.me/79264478880" target="_blank" rel="noopener">WhatsApp <svg class="ic"><use href="#i-aur"/></svg></a>
+        <a href="https://t.me/+79264478880" target="_blank" rel="noopener">Telegram <svg class="ic"><use href="#i-aur"/></svg></a>
+      </div>
+      <p class="appt-note">Форма сообщения ничего никуда не отправляет: текст собирается в вашем браузере, и вы сами решаете, куда его переслать.</p>
+    </div>
+    <div class="appt-r">
+      <div class="form-wrap">
+        <h3>Сообщение мастеру</h3>
+        <p class="sub">Выберите услугу — текст соберётся сам</p>
+        <form class="form" id="form" novalidate>
+          <div class="two">
+            <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" autocomplete="given-name" placeholder="Как к вам обращаться" maxlength="80" required aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div>
+            <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" maxlength="25" required aria-describedby="e-phone"><p class="err" id="e-phone" role="alert"></p></div>
+          </div>
+          <div class="field"><label for="f-what">Услуга <span>Необязательно</span></label><select id="f-what" name="what"><option value="">Пока не знаю — нужна консультация</option></select></div>
+          <div class="field"><label for="f-comment">Комментарий <span>Необязательно</span></label><textarea id="f-comment" name="comment" maxlength="600" placeholder="Например: удобный день и время"></textarea></div>
+          <div class="field"><p class="preview-lbl">Текст сообщения</p><div class="preview" id="preview" aria-live="polite"></div></div>
+          <button class="abtn" type="submit" data-act="wa">Открыть WhatsApp с текстом <svg class="ic"><use href="#i-aur"/></svg></button>
+          <div class="alt-acts">
+            <button type="button" data-act="tg">Telegram <svg class="ic"><use href="#i-aur"/></svg></button>
+            <button type="button" data-act="copy">Скопировать текст <svg class="ic"><use href="#i-copy"/></svg></button>
+            <a href="tel:+79264478880">Позвонить <svg class="ic"><use href="#i-aur"/></svg></a>
+          </div>
+          <p class="status" id="status" role="status"></p>
+          <p class="privacy">Данные никуда не отправляются: сайт — демо без сервера. В Telegram нельзя передать готовый текст по ссылке, поэтому он копируется — вставьте его в чат.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 FAQ -->
+  <section class="sec faq" id="faq" aria-labelledby="faq-title">
+    <div class="sec-top"><span class="lbl">Частые вопросы</span><span class="num">08 / Tillo. Barber</span></div>
+    <div class="faq-grid">
+      <div class="faq-l">
+        <h2 class="h2" id="faq-title">Коротко<br><span class="m">о главном.</span></h2>
+        <p>Ответы — только по данным 2ГИС<br>и Яндекс Карт.</p>
+        <a class="u-link" href="#appointment">Записаться <svg class="ic"><use href="#i-adr"/></svg></a>
+      </div>
+      <div class="qs" id="faqList">
+        <div class="q"><button type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n">01</span><span class="qt">Где находится барбершоп?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a1" role="region" aria-labelledby="q1">Москва, Шипиловская ул., 58 к1, 3 этаж, офис 301 — Зябликово. Ближайшее метро — «Шипиловская» (240 м по Яндекс Картам). Вход в здание — под вывеской OZON (по фото на Яндекс Картах).</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n">02</span><span class="qt">Какие часы работы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a2" role="region" aria-labelledby="q2" hidden>Барбершоп работает по предварительной записи. Время работы уточняйте по телефону <a href="tel:+79264478880">+7 926 447-88-80</a>.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n">03</span><span class="qt">Как записаться?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a3" role="region" aria-labelledby="q3" hidden>По телефону <a href="tel:+79264478880">+7 926 447-88-80</a>, в <a href="https://wa.me/79264478880" target="_blank" rel="noopener">WhatsApp</a> или <a href="https://t.me/+79264478880" target="_blank" rel="noopener">Telegram</a>. Онлайн-записи в карточках нет.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a4" id="q4"><span class="n">04</span><span class="qt">Сколько стоит стрижка?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a4" role="region" aria-labelledby="q4" hidden>Стоимость уточняйте по телефону: актуального прайс-листа в открытых источниках нет.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a5" id="q5"><span class="n">05</span><span class="qt">Стригут ли детей?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a5" role="region" aria-labelledby="q5" hidden>Да, детская стрижка указана в карточке барбершопа в 2ГИС.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a6" id="q6"><span class="n">06</span><span class="qt">Как можно оплатить?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a6" role="region" aria-labelledby="q6" hidden>Наличными (по 2ГИС и Яндекс Картам) или переводом с карты (по 2ГИС).</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a7" id="q7"><span class="n">07</span><span class="qt">Есть лифт и пандус?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a7" role="region" aria-labelledby="q7" hidden>На Яндекс Картах указан лифт. В 2ГИС — пандус, широкий лифт, доступный вход с детской коляской и частично доступный вход на инвалидной коляске.</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="f-top">
+    <a class="logo" href="#top" aria-label="Tillo. Barber — наверх">tillo<b class="ldot">.</b>barber</a>
+    <nav class="f-links" aria-label="Разделы в подвале">
+      <a href="#services">Услуги</a><a href="#about">О барбершопе</a><a href="#reviews">Отзывы</a><a href="#works">Фото</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="f-up" href="#top">Наверх <svg class="ic"><use href="#i-au"/></svg></a>
+  </div>
+  <div class="f-bot">
+    <p>Tillo. Barber / барбершоп, Москва, Зябликово</p>
+    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные — из карточек <a href="https://2gis.ru/moscow/firm/70000001087044778" target="_blank" rel="noopener">2ГИС</a> и <a href="https://yandex.ru/maps/org/tillo_barber/129228769747/" target="_blank" rel="noopener">Яндекс Карт</a>. Фото: Яндекс Карты, карточка заведения. Шрифт Manrope (OFL).</p>
+    <p class="f-credits">Ножницы на первом экране и в карточке услуги — фото Wikimedia Commons (фон убран, добавлена тень, цветокоррекция): <a href="https://commons.wikimedia.org/wiki/File:Standard-type_haircutting_shears_for_hairdressers.jpg" target="_blank" rel="noopener">Pittigrilli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>; обработанное изображение распространяется на тех же условиях.</p>
+  </div>
+</footer>
+
+<script type="application/json" id="catalog">
+{"categories":[
+ {"id":"cut","name":"Стрижки","title":"Стрижки","services":[
+  {"name":"Мужская стрижка","desc":"Указана в карточках барбершопа на Яндекс Картах и в 2ГИС. Из отзыва: «примерная стрижка по времени минут 20».","img":"work-fade-2.webp","wide":true},
+  {"name":"Детская стрижка","desc":"Указано в карточке 2ГИС.","img":"shears"}]}
+]}
+</script>
+<script src="js/main.js?v=1" defer></script>
+</body>
+</html>
